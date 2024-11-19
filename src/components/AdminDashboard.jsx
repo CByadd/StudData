@@ -118,6 +118,7 @@ const AdminDashboard = () => {
         </ul>
         <button type="submit">Add Student</button>
       </form>
+      
     </div>
   );
 };
