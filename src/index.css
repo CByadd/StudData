@@ -241,6 +241,8 @@ body{
   border: 1px white solid;
   padding: .4rem;
   margin-top: 1rem;
+  list-style-type: none;
+
 }
 
 .Markcon li{
@@ -308,4 +310,8 @@ display: flex;
   justify-content: center;
   flex-direction: column;
 text-transform: uppercase;
+  list-style-type: none;
+
+.stum li{
+text-transform:uppercase;
 }
