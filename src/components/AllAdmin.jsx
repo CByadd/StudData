@@ -54,13 +54,13 @@ const AllAdmin = () => {
                 <td>{student.email}</td>
                 <td>
                   {Object.entries(student.subjects).length > 0 ? (
-                    <ul className="stum">
+                    <span className="stum">
                       {Object.entries(student.subjects).map(([subject, marks]) => (
                         <p key={subject}>
                           {subject}: {marks} 
                         </p>
                       ))}
-                    </ul>
+                    </span>
                   ) : (
                     <p>No subjects available</p>
                   )}
