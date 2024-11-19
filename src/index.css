@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 
 @keyframes move {
   100% {
@@ -215,18 +216,29 @@
 *{
   margin:0;
   padding:0;
-  font-family: "Roboto Mono", monospace;
+  font-family: "Bebas Neue", sans-serif;
   list-style-type: none;
 }
 
 body{
   background:black;
-  color:white;
+  color:rgb(255, 255, 255);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
   text-align: center;
+  height: 100%;
+  overflow: hidden;
+  background-color:#99ffb8;
+  overflow-y: scroll;
+background-repeat: no-repeat;
+background-image:
+radial-gradient(at 2% 74%, hsla(161,93%,75%,1) 0px, transparent 50%),
+radial-gradient(at 0% 15%, hsla(212,94%,60%,1) 0px, transparent 50%),
+radial-gradient(at 84% 4%, hsla(152,60%,73%,1) 0px, transparent 50%),
+radial-gradient(at 59% 32%, hsla(141,98%,62%,1) 0px, transparent 50%),
+radial-gradient(at 67% 73%, hsla(145,70%,68%,1) 0px, transparent 50%);
 }
 
 
@@ -312,15 +324,140 @@ display: flex;
   flex-direction: column;
 text-transform: uppercase;
   list-style-type: none;
-list-styling:none,
+list-styling:none;
 
+}
+
+.stum p{
+  display: flex;
+  align-items: center;
+
+ justify-content: space-between;
+ width: 100%;
+ border: 1px rgb(0, 0, 0) solid;
+}
+
+.stum p a:nth-child(1){
+  margin-left:10px; 
+}
+.stum p a:nth-child(2){
+  margin-right:2rem; 
+}
 .stum li{
 text-transform:uppercase;
 list-style-type: none;
 }
 
 
+
 tbody tr td{
 text-wrap:wrap;
 text-align:center;
+align-items: center;
+justify-content: space-between;
+background: rgb(255, 255, 255);
+
+}
+
+tbody tr{
+  display: flex;
+  flex-direction: column;
+  width: 90dvw;
+  
+  
+  
+ 
+  
+  
+}
+
+
+.adminconte{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  
+}
+
+/* AllAdmin.css */
+.admin-container {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.students-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.student-card {
+  width: 100%;
+  max-width: 350px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  -webkit-box-shadow: -3px 0px 29px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: -3px 0px 29px 0px rgba(0,0,0,0.75);
+box-shadow: -3px 0px 29px 0px rgba(0,0,0,0.75);
+color: #000;
+}
+
+.student-card h3 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.student-card p {
+  font-size: 1em;
+  color: #666;
+}
+
+.subjects-info {
+  margin-top: 15px;
+  /* background: red; */
+}
+
+.subject {
+  font-size: 1em;
+  color: #333;
+  margin-bottom: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.subject-name {
+  font-weight: bold;
+  width: 60%;
+  text-align: left;
+}
+
+.subject-marks {
+  color: #007bff;
+  margin-left: 5px;
+  width: 30%;
+}
+.subject-div{
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+p {
+  color: #777;
 }
