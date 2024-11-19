@@ -317,7 +317,7 @@ text-transform:uppercase;
 }
 
 
-tbody tr{
+tbody tr td{
 text-wrap:wrap;
 text-align:center;
 }
