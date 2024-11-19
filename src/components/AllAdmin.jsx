@@ -56,9 +56,9 @@ const AllAdmin = () => {
                   {Object.entries(student.subjects).length > 0 ? (
                     <ul className="stum">
                       {Object.entries(student.subjects).map(([subject, marks]) => (
-                        <li key={subject}>
+                        <p key={subject}>
                           {subject}: {marks} 
-                        </li>
+                        </p>
                       ))}
                     </ul>
                   ) : (
