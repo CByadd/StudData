@@ -57,7 +57,7 @@ const AllAdmin = () => {
                     <ul>
                       {Object.entries(student.subjects).map(([subject, marks]) => (
                         <li key={subject}>
-                          {subject}: {marks} marks
+                          {subject}: {marks} 
                         </li>
                       ))}
                     </ul>
