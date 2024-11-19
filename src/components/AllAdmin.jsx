@@ -18,7 +18,7 @@ const AllAdmin = () => {
             id: doc.id,
             name: data.name,
             email: data.email,
-            subjects: data.subjects || {}
+            subjects: data.subjects || {} // Handle missing subjects data
           };
         });
 
@@ -32,43 +32,38 @@ const AllAdmin = () => {
   }, []);
 
   return (
-    <div>
+    <div className="admin-container">
       <h1>Admin Dashboard</h1>
       <h2>All Students and Their Marks</h2>
 
       {students.length === 0 ? (
         <p>No students found.</p>
       ) : (
-        <table border="1">
-          <thead>
-            <tr>
-              <th>Name</th>
-              <th>Email</th>
-              <th>Subjects and Marks</th>
-            </tr>
-          </thead>
-          <tbody>
-            {students.map(student => (
-              <tr key={student.id}>
-                <td>{student.name}</td>
-                <td>{student.email}</td>
-                <td>
-                  {Object.entries(student.subjects).length > 0 ? (
-                    <span className="stum">
-                      {Object.entries(student.subjects).map(([subject, marks]) => (
-                        <p key={subject}>
-                          {subject}: {marks} 
-                        </p>
-                      ))}
-                    </span>
-                  ) : (
-                    <p>No subjects available</p>
-                  )}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <div className="students-list">
+          {students.map(student => (
+            <div key={student.id} className="student-card">
+              <div className="student-info">
+                <h3>{student.name}</h3>
+                {/* <p>Email: {student.email}</p> */}
+              </div>
+
+              {/* Check if the student has any subjects before displaying */}
+              {Object.entries(student.subjects).length > 0 ? (
+                <div className="subjects-info">
+                  {Object.entries(student.subjects).map(([subject, marks]) => (
+                    <div key={subject} className="subject">
+                      <span className="subject-name">{subject}</span>
+                      <span className="subject-div">:</span>
+                      <span className="subject-marks">{marks}</span>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p>No subjects available</p>
+              )}
+            </div>
+          ))}
+        </div>
       )}
     </div>
   );
