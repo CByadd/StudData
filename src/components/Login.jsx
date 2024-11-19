@@ -30,7 +30,10 @@ const Login = () => {
 
       if (userData.role === "admin") {
         navigate("/admin");
-      } else if (userData.role === "student") {
+      } else if(userData.role === "set"){
+navigate("/set");
+}
+else if (userData.role === "student") {
         // Pass the email to the StudentDashboard
         navigate("/student", { state: { userEmail: email } });
       }
