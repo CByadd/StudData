@@ -315,3 +315,9 @@ text-transform: uppercase;
 .stum li{
 text-transform:uppercase;
 }
+
+
+tbody tr{
+text-wrap:wrap;
+text-align:center;
+}
